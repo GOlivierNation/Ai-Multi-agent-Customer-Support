@@ -1,0 +1,12 @@
+fastapi>=0.109,<0.115
+uvicorn[standard]>=0.27,<0.32
+python-dotenv>=1.0
+supabase>=2.3
+openai>=1.12
+langgraph>=0.0.26
+langchain-openai>=0.0.6
+langchain-core>=0.1.23
+langchain-community>=0.0.20
+pydantic>=2.6
+pydantic-settings>=2.1
+httpx>=0.26
